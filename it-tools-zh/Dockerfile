@@ -1,5 +1,5 @@
-ARG IT_TOOLS_ZH_DOCKER_VER=20261107
-ARG IT_TOOLS_VER=e775893
+ARG IT_TOOLS_ZH_DOCKER_VER=20261116
+ARG IT_TOOLS_VER=cf6df4e
 
 FROM ghcr.io/dothebetter/baseimage_it-tools-zh:${IT_TOOLS_VER} AS www-builder
 

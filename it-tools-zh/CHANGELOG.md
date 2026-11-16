@@ -1,4 +1,21 @@
 # 更新日志
+## 2026年11月16日 更新
+镜像版本：dothebetter/it-tools-zh:20261116
+1. 更新上游仓库commits版本cf6df4e，release版本2026.10.25。
+2. 新增工具（6个）
+    - paste-image（粘贴图片）：图片类工具，从剪贴板粘贴图片并转换为 PNG/JPEG/WebP 下载，支持质量调节、复制图片或 Base64、会话内多图管理
+    - whitespace-cleaner（空格清理器）：文本类工具，清理终端/Claude 代码输出，去除行号、ANSI 颜色码、方框图形、项目符号、diff 标记与行尾空格，并归一缩进、合并空行、断开硬换行
+    - cli-banner-generator（CLI 横幅生成器）：文本类工具，生成 ASCII 横幅/MOTD，可配置边框字符与宽度
+    - current-loop-4-20ma-converter（4-20 mA 转换器）：自动化类工具，4-20 mA（或 0-20 mA）与工程值互转，含 NAMUR NE 43 回路诊断
+    - voltage-0-10v-converter（0-10V转换器）：自动化类工具，0-10 V/2-10 V/0-5 V/1-5 V/±10 V 与工程值互转
+    - analog-scaling-calculator（模拟缩放计算器）：自动化类工具，原始 PLC 模拟值（西门子 0-27648、施耐德 0-10000、12/15/16 位等）与工程值互转
+3. 有变动的工具（4个）
+    - percentage-calculator（百分比计算器）：修复清空任一输入后结果仍残留的问题，计算逻辑抽到独立 service，缺失输入与除零统一返回空串，补单测与 e2e
+    - fortune-wheel（幸运转盘）：颜色改为按选项文本哈希生成（原按下标），增删/排序后配色更稳定；新增“旋转后移除中奖项”选项；界面改为卡片布局并压缩移动端中心圆尺寸；文案改为 i18n
+    - json-patch（JSON 补丁测试器）：名称与描述从硬编码英文改为 i18n
+    - keyboard-tester（键盘测试器）：名称与描述从硬编码英文改为 i18n
+
+
 ## 2026年11月7日 更新
 镜像版本：dothebetter/it-tools-zh:20261107
 1. 更新上游仓库commits版本e775893，release版本2026.10.25。
