@@ -1,4 +1,9 @@
 # 更新日志
+## 2026年11月16日 更新
+镜像版本：dothebetter/aria2:1.37.0-20261116
+1. 升级AriaNG增强版版本为3.0.0
+2. 升级Filebrowser Quantum版本为v2.0.2-stable
+
 ## 2026年8月31日 更新
 镜像版本：dothebetter/aria2:1.37.0-20260831
 1. 升级Filebrowser Quantum版本为v1.5.5-stable
