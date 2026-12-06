@@ -7,7 +7,7 @@ on:
 
 
 jobs:
-  check-image-info:
+  Check-image-info:
     runs-on: ubuntu-latest
     steps:
       - name: Install Dependencies
@@ -91,16 +91,20 @@ jobs:
         run: |
           # 加载函数定义并执行
           source /tmp/image_info.sh
-          get_image_info "ghcr.io/dothebetter/rsync"
+          get_image_info "ghcr.io/dothebetter/aria2"
+          get_image_info "ghcr.io/dothebetter/banban-docker"
           get_image_info "ghcr.io/dothebetter/caddy2"
-          get_image_info "ghcr.io/dothebetter/kms"
+          get_image_info "ghcr.io/dothebetter/composerize"
           get_image_info "ghcr.io/dothebetter/hello-world"
+          get_image_info "ghcr.io/dothebetter/it-tools-zh"
+          get_image_info "ghcr.io/dothebetter/kms"
+          get_image_info "ghcr.io/dothebetter/net-mssql"
+          get_image_info "ghcr.io/dothebetter/nut-netserver"          
+          get_image_info "ghcr.io/dothebetter/rsync"
           get_image_info "ghcr.io/dothebetter/zerotier-client"
           get_image_info "ghcr.io/dothebetter/zerotier-moon"
-          get_image_info "ghcr.io/dothebetter/composerize"
-          get_image_info "ghcr.io/dothebetter/nut-netserver"
-          get_image_info "ghcr.io/dothebetter/aria2"
-          get_image_info "ghcr.io/dothebetter/it-tools-zh"
+
+
 
       - name: Display Output File Content
         shell: bash
@@ -109,7 +113,7 @@ jobs:
           cat /tmp/image_info.txt
 
       - name: Checkout Code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Update README.md
         shell: bash
@@ -140,9 +144,14 @@ jobs:
     needs: [check-image-info]
     if: always()
     runs-on: ubuntu-latest
+    permissions:
+      actions: write
+      contents: read
     steps:
       - name: Delete workflow runs
-        uses: Mattraks/delete-workflow-runs@main
+        uses: Mattraks/delete-workflow-runs@v2
         with:
+          token: ${{ github.token }}
+          repository: ${{ github.repository }}
           retain_days: 1
           keep_minimum_runs: 2

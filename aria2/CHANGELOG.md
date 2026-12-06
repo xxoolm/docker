@@ -1,4 +1,49 @@
 # 更新日志
+## 2026年11月16日 更新
+镜像版本：dothebetter/aria2:1.37.0-20261116
+1. 升级AriaNG增强版版本为3.0.0
+2. 升级Filebrowser Quantum版本为v2.0.2-stable
+
+## 2026年8月31日 更新
+镜像版本：dothebetter/aria2:1.37.0-20260831
+1. 升级Filebrowser Quantum版本为v1.5.5-stable
+
+## 2026年8月30日 更新
+镜像版本：dothebetter/aria2:1.37.0-20260830
+1. 升级Filebrowser Quantum版本为v1.5.4-stable
+
+## 2026年8月23日 更新
+镜像版本：dothebetter/aria2:1.37.0-20260823
+1. 升级Filebrowser Quantum版本为v1.5.3-stable
+
+## 2026年8月15日 更新
+镜像版本：dothebetter/aria2:1.37.0-20260815
+1. 升级Filebrowser Quantum版本为v1.5.2-stable
+
+## 2026年8月13日 更新
+镜像版本：dothebetter/aria2:1.37.0-20260813
+1. 升级Filebrowser Quantum版本为v1.5.1-stable
+2. 升级1.37.0 aria2c版本二进制文件依赖为最新版本
+
+## 2026年7月25日 更新
+镜像版本：dothebetter/aria2:1.37.0-20260725
+1. 升级Filebrowser Quantum版本为v1.5.0-stable
+2. 升级s6-overlay版本为3.2.3.2
+3. 升级1.37.0 aria2c版本二进制文件依赖为最新版本
+
+## 2026年7月5日 更新
+镜像版本：dothebetter/aria2:1.37.0-20260705
+1. 升级Filebrowser Quantum版本为v1.4.0-stable
+2. 升级AriaNG增强版版本为2.8.2
+3. 升级1.37.0 aria2c版本二进制文件依赖为最新版本
+
+## 2026年6月12日 更新
+镜像版本：dothebetter/aria2:1.37.0-202606012
+1. 改用Filebrowser Quantum，版本为v1.3.3-stable
+2. 改用AriaNG增强版
+3. 升级Alpine版本为3.24
+4. 升级s6-overlay版本为3.2.3.0
+5. 升级1.37.0 aria2c版本二进制文件依赖为最新版本
 
 ## 2025年7月7日 更新
 镜像版本：dothebetter/aria2:1.37.0-20250722
