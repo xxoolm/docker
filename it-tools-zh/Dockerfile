@@ -1,5 +1,5 @@
-ARG IT_TOOLS_ZH_DOCKER_VER=20261116
-ARG IT_TOOLS_VER=cf6df4e
+ARG IT_TOOLS_ZH_DOCKER_VER=20261206
+ARG IT_TOOLS_VER=0876ebb
 
 FROM ghcr.io/dothebetter/baseimage_it-tools-zh:${IT_TOOLS_VER} AS www-builder
 
@@ -12,7 +12,7 @@ RUN xcaddy build \
     && /usr/bin/caddy version \
     && /usr/bin/caddy list-modules --packages | grep -F 'http.handlers.replace_response'
 
-FROM alpine:3.24
+FROM alpine:3.25
 ARG S6_VER=3.2.3.2
 ARG BASE_URL=/
 

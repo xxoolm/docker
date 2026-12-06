@@ -1,4 +1,24 @@
 # 更新日志
+## 2026年12月6日 更新
+镜像版本：dothebetter/it-tools-zh:20261206
+1. 更新上游仓库commits版本0876ebb，release版本v2026.11.22。
+2. 更新基础镜像为 Alpinepine:3.25。
+3. 新增工具（5个）
+	- xml-diff（XML差异）：XML 类工具，粘贴或导入两份 XML 比较结构差异，支持 XML 格式校验与“仅显示差异”
+	- running-planner（跑步配速规划器）：数据类工具，按配速/距离/比赛项目（5K、10K、半马、全马、50K 等）推算预计完赛时间与各检查点用时
+	- ssh-key-converter（SSH密钥格式转换器）：加密类工具，自动识别并在 OpenSSH、RFC 4716、PEM（PKCS#1）、PKCS#8 之间转换 SSH 公私钥
+	- matter-qr-code-decoder（Matter QR code decoder，中文文案暂缺）：条码类工具，解析 Matter 入网二维码载荷（MT:...），输出手动配对码、Passcode、Discriminator、厂商/产品 ID 与发现能力
+	- password-generator（密码生成器）：生成器类工具，用加密随机生成安全密码，支持大小写/数字/符号/自定义字符集、排除易混字符、长度与数量可调，并互链到密码短语生成器
+4. 有变动的工具（8个）
+	- date-time-converter（日期时间转换器）：新增 Julian Date（YYYY/DDD）格式；.Net ticks 匹配改为整串纯数字，修复误匹配
+	- fortune-wheel（幸运转盘）：修复字符串哈希为负数时色相段越界，对比色计算改用绝对值并取模
+	- integer-base-converter（整数进制转换器）：新增位字段（Bit Fields）区块，可按位查看与编辑，补模型单测与 e2e，关键词补充
+	- list-converter（列表转换器）：去重前先执行 trim，避免“apple”与“ apple”未合并；补单测与 e2e
+	- mac-address-converter（MAC 地址转换器）：新增 MAC/EUI-48/EUI-64 多格式校验，支持多行/多地址批量转换，非法地址给出错误提示
+	- passphrase-generator（密码短语生成器）：接入 zxcvbn 显示每条强度进度条，并新增跳转令牌生成器的互链
+	- token-generator（令牌生成器）：同样接入 zxcvbn 强度显示，并新增跳转密码短语生成器的互链
+	- running-pace-calculator（跑步配速计算器）：新增常用距离预设按钮（100m～马拉松、50km），错误与结果文案改为 i18n
+
 ## 2026年11月16日 更新
 镜像版本：dothebetter/it-tools-zh:20261116
 1. 更新上游仓库commits版本cf6df4e，release版本2026.10.25。
